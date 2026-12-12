@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pemesanan | BabyKu Store</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+
+<body data-page="pesan">
+
+    <div class="topbar">
+        ♡ Sedikit kebahagiaan untuk si kecil ♡
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <a class="logo" href="index.html">
+            <span class="logo-icon">♡</span> BabyKu
+            <small>STORE</small>
+        </a>
+
+        <nav>
+
+            <a href="index.html">Beranda</a>
+
+            <a href="index.html#produk">Produk</a>
+
+            <a href="keranjang.html">
+                Keranjang <span class="badge" id="badge">0</span>
+            </a>
+
+            <a class="active" href="pesan.html">Pesan</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="page-main">
+
+        <!-- PAGE TITLE -->
+        <div class="page-title">
+
+            <span class="eyebrow">
+                ALMOST THERE
+            </span>
+
+            <h1>
+                Formulir <em>Pemesanan</em>
+            </h1>
+
+            <p>
+                Isi data penerima dengan benar agar pesanan sampai dengan aman.
+            </p>
+
+        </div>
+
+
+        <!-- ORDER LAYOUT -->
+        <div class="order-layout">
+
+            <!-- RECIPIENT INFORMATION -->
+            <section class="panel">
+
+                <h2>Informasi Penerima</h2>
+
+                <form id="formPesan" novalidate>
+
+                    <label for="nama">Nama lengkap</label>
+
+                    <input
+                        id="nama"
+                        type="text"
+                        placeholder="Masukkan nama lengkap"
+                    >
+
+                    <small class="err" id="eNama"></small>
+
+
+                    <label for="hp">Nomor handphone</label>
+
+                    <input
+                        id="hp"
+                        type="tel"
+                        placeholder="Contoh: 081234567890"
+                    >
+
+                    <small class="err" id="eHp"></small>
+
+
+                    <label for="alamat">Alamat lengkap</label>
+
+                    <textarea
+                        id="alamat"
+                        rows="4"
+                        placeholder="Nama jalan, nomor rumah, RT/RW, kelurahan, kecamatan, kota"
+                    ></textarea>
+
+                    <small class="err" id="eAlamat"></small>
+
+
+                    <!-- SHIPPING AND PAYMENT -->
+                    <div class="form-row">
+
+                        <div>
+
+                            <label for="kurir">Kurir pengiriman</label>
+
+                            <select id="kurir">
+
+                                <option value="15000">
+                                    Reguler - Rp15.000
+                                </option>
+
+                                <option value="25000">
+                                    Express - Rp25.000
+                                </option>
+
+                                <option value="10000">
+                                    Ekonomi - Rp10.000
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div>
+
+                            <label for="bayar">Metode pembayaran</label>
+
+                            <select id="bayar">
+
+                                <option value="Transfer Bank">
+                                    Transfer Bank
+                                </option>
+
+                                <option value="COD">
+                                    COD
+                                </option>
+
+                                <option value="E-Wallet">
+                                    E-Wallet
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SUBMIT ORDER -->
+                    <button class="btn btn-full" type="submit">
+                        Buat Pesanan Sekarang ♡
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- PAYMENT SUMMARY -->
+            <aside class="panel summary">
+
+                <h2>Ringkasan Pembayaran</h2>
+
+                <div class="summary-line">
+
+                    <span>Subtotal</span>
+                    <b id="sub">Rp0</b>
+
+                </div>
+
+                <div class="summary-line">
+
+                    <span>Diskon voucher</span>
+                    <b id="potong">-Rp0</b>
+
+                </div>
+
+                <div class="summary-line">
+
+                    <span>Ongkos kirim</span>
+                    <b id="ongkir">Rp0</b>
+
+                </div>
+
+                <div class="summary-line total">
+
+                    <span>Total</span>
+                    <b id="total">Rp0</b>
+
+                </div>
+
+                <p class="helper">
+                    Gratis ongkir untuk subtotal belanja minimal Rp200.000.
+                </p>
+
+            </aside>
+
+        </div>
+
+
+        <!-- ORDER HISTORY -->
+        <section class="panel history">
+
+            <h2>Riwayat Pesanan</h2>
+
+            <div id="riwayat"></div>
+
+        </section>
+
+
+        <!-- SUCCESS MESSAGE -->
+        <p id="info" class="success-message"></p>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a class="logo" href="index.html">
+            ♡ BabyKu
+            <small>STORE</small>
+        </a>
+
+        <small>
+            © 2026 BabyKu Store.
+        </small>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BabyKu Store | Kebutuhan Si Kecil</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+
+<body data-page="katalog">
+
+    <div class="topbar">
+        ♡ Temukan kebutuhan terbaik untuk si kecil di BabyKu Store ♡
+    </div>
+
+    <header class="site-header">
+
+        <a class="logo" href="index.html">
+            <span class="logo-icon">♡</span> BabyKu
+            <small>STORE</small>
+        </a>
+
+        <nav>
+            <a class="active" href="index.html">Beranda</a>
+            <a href="#produk">Produk</a>
+
+            <a href="keranjang.html">
+                Keranjang <span class="badge" id="badge">0</span>
+            </a>
+
+            <a href="pesan.html">Pesan</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-copy">
+
+                <span class="eyebrow">
+                    WELCOME TO BABYKU STORE
+                </span>
+
+                <h1>
+                    Semua kebutuhan si kecil,
+                    <em>dengan penuh cinta.</em>
+                </h1>
+
+                <p>
+                    Temukan perlengkapan bayi pilihan untuk menemani setiap
+                    momen tumbuh kembang buah hati.
+                </p>
+
+                <a class="btn" href="#produk">
+                    Belanja Sekarang <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="hero-art">
+
+                <div class="hero-circle">♡</div>
+
+                <div class="hero-note">
+                    Little things<br>
+                    <b>big love</b>
+                </div>
+
+                <span class="hero-star">✦</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- BENEFITS SECTION -->
+        <section class="benefits">
+
+            <article>
+                <span>🚚</span>
+
+                <div>
+                    <b>Pengiriman Aman</b>
+                    <small>Pesanan dikemas dengan baik</small>
+                </div>
+            </article>
+
+            <article>
+                <span>♡</span>
+
+                <div>
+                    <b>Produk Pilihan</b>
+                    <small>Untuk kebutuhan si kecil</small>
+                </div>
+            </article>
+
+            <article>
+                <span>🎀</span>
+
+                <div>
+                    <b>Belanja Mudah</b>
+                    <small>Praktis dari rumah</small>
+                </div>
+            </article>
+
+        </section>
+
+
+        <!-- PRODUCT SECTION -->
+        <section class="section" id="produk">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        PILIHAN UNTUK BUAH HATI
+                    </span>
+
+                    <h2>
+                        Produk <em>BabyKu</em>
+                    </h2>
+
+                    <p>
+                        Lengkapi kebutuhan si kecil dengan produk favorit.
+                    </p>
+
+                </div>
+
+                <div class="flash-clock">
+                    ✨ Promo pilihan
+                    <b id="timer">00:00:00</b>
+                </div>
+
+            </div>
+
+
+            <!-- FLASH SALE -->
+            <div class="flash-grid" id="flash"></div>
+
+
+            <!-- SEARCH AND SORT -->
+            <div class="catalog-tools">
+
+                <input
+                    type="search"
+                    id="cari"
+                    placeholder="Cari produk bayi..."
+                >
+
+                <select id="urut" aria-label="Urutkan produk">
+
+                    <option value="default">
+                        Urutkan: Rekomendasi
+                    </option>
+
+                    <option value="murah">
+                        Harga termurah
+                    </option>
+
+                    <option value="mahal">
+                        Harga termahal
+                    </option>
+
+                    <option value="rating">
+                        Rating tertinggi
+                    </option>
+
+                    <option value="laris">
+                        Paling laris
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- PRODUCT CATEGORY -->
+            <div class="category-list" id="kategori"></div>
+
+            <p class="result-count" id="hitung"></p>
+
+
+            <!-- PRODUCT GRID -->
+            <div class="product-grid" id="grid"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PRODUCT DETAIL MODAL -->
+    <div class="modal" id="modal">
+
+        <div class="modal-box">
+
+            <button
+                class="modal-close"
+                id="tutup"
+                aria-label="Tutup"
+            >
+                ×
+            </button>
+
+            <div id="isiModal"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a class="logo" href="index.html">
+            ♡ BabyKu
+            <small>STORE</small>
+        </a>
+
+        <p>
+            Teman terbaik untuk kebutuhan si kecil.
+        </p>
+
+        <small>
+            © 2026 BabyKu Store. Dibuat untuk proyek UAS Pemrograman Web 1.
+        </small>
+
+    </footer>
+
+</body>
+
+</html>

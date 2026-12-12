@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Keranjang | BabyKu Store</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+
+<body data-page="keranjang">
+
+    <div class="topbar">
+        ♡ Terima kasih sudah berbelanja di BabyKu Store ♡
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <a class="logo" href="index.html">
+            <span class="logo-icon">♡</span> BabyKu
+            <small>STORE</small>
+        </a>
+
+        <nav>
+
+            <a href="index.html">Beranda</a>
+
+            <a href="index.html#produk">Produk</a>
+
+            <a class="active" href="keranjang.html">
+                Keranjang <span class="badge" id="badge">0</span>
+            </a>
+
+            <a href="pesan.html">Pesan</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="page-main">
+
+        <!-- PAGE TITLE -->
+        <div class="page-title">
+
+            <span class="eyebrow">
+                YOUR SHOPPING BAG
+            </span>
+
+            <h1>
+                Keranjang <em>Belanja</em>
+            </h1>
+
+            <p>
+                Periksa kembali produk pilihanmu sebelum melanjutkan.
+            </p>
+
+        </div>
+
+
+        <!-- CART LAYOUT -->
+        <div class="cart-layout">
+
+            <!-- SELECTED PRODUCTS -->
+            <section class="panel">
+
+                <div class="panel-title">
+
+                    <h2>Produk yang dipilih</h2>
+
+                    <button class="text-button" id="kosongkan">
+                        Kosongkan keranjang
+                    </button>
+
+                </div>
+
+                <div id="isiKeranjang"></div>
+
+            </section>
+
+
+            <!-- SHOPPING SUMMARY -->
+            <aside class="panel summary">
+
+                <h2>Ringkasan Belanja</h2>
+
+                <label for="kode">Kode voucher</label>
+
+                <div class="voucher-row">
+
+                    <input
+                        id="kode"
+                        placeholder="Contoh: BAYI10"
+                    >
+
+                    <button class="btn btn-small" id="pakai">
+                        Pakai
+                    </button>
+
+                </div>
+
+                <p id="pVoucher" class="helper">
+                    Coba voucher BAYI10 atau PINK20.
+                </p>
+
+
+                <!-- PRICE DETAILS -->
+                <div class="summary-line">
+
+                    <span>Subtotal</span>
+                    <b id="sub">Rp0</b>
+
+                </div>
+
+                <div class="summary-line">
+
+                    <span>Diskon voucher</span>
+                    <b id="potong">-Rp0</b>
+
+                </div>
+
+                <div class="summary-line total">
+
+                    <span>Total</span>
+                    <b id="total">Rp0</b>
+
+                </div>
+
+
+                <!-- CHECKOUT BUTTON -->
+                <a class="btn btn-full" href="pesan.html">
+                    Lanjut ke Pemesanan →
+                </a>
+
+                <a class="back-link" href="index.html">
+                    ← Lanjut belanja
+                </a>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a class="logo" href="index.html">
+            ♡ BabyKu
+            <small>STORE</small>
+        </a>
+
+        <small>
+            © 2026 BabyKu Store.
+        </small>
+
+    </footer>
+
+</body>
+
+</html>
