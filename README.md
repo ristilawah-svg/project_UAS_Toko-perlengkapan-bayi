@@ -47,6 +47,31 @@ project_UAS_Toko-perlengkapan-bayi/
 2. Buka folder proyek.
 3. Buka `index.html` di browser, atau gunakan ekstensi **Live Server** di VS Code.
 
-## Pembuat
+## Cara kerja singkat
 
-Dibuat oleh **ristilawah-svg** untuk proyek UAS Pemrograman Web 1.
+- Setiap halaman memuat `app.js`. Fungsi yang dijalankan ditentukan dari atribut `data-page` pada tag `<body>` (`beranda`, `katalog`, `keranjang`, dan `pesan`).
+- Data produk (24 produk) dan data voucher ada di dalam `app.js`.
+- Keranjang, favorit, voucher, dan riwayat pesanan disimpan di LocalStorage dengan kunci `cart`, `fav`, `voucher`, dan `pesanan`.
+- Saat produk ditambahkan ke keranjang, jumlahnya dicek terhadap stok sehingga tidak bisa melebihi stok yang tersedia.
+- Ongkos kirim mengikuti kurir yang dipilih, dan otomatis gratis jika subtotal belanja minimal Rp200.000.
+
+## Validasi form
+
+- Nama lengkap minimal 3 karakter.
+- Nomor handphone diawali `08` dan terdiri dari 10 sampai 13 digit.
+- Alamat lengkap minimal 10 karakter.
+- Pesanan tidak bisa dibuat jika keranjang masih kosong.
+- Kode voucher harus valid (`BAYI10` atau `PINK20`).
+- Jumlah produk di keranjang tidak boleh melebihi stok.
+
+## Catatan
+
+- jQuery dimuat dari CDN, jadi dibutuhkan koneksi internet saat pertama kali dibuka.
+- Jika gambar produk tidak ditemukan, aplikasi otomatis menampilkan gambar pengganti dari internet.
+- Stok produk diambil dari data di `app.js` dan belum berkurang otomatis setelah pesanan dibuat.
+- Data tersimpan per browser dan per perangkat karena memakai LocalStorage.
+
+## Pembuat
+Nama: ristilawah
+NIM: 241091700744
+Mata kuliah: Pemrograman Web 1
