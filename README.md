@@ -10,15 +10,19 @@ Tampilannya dibuat lembut dan hangat dengan nuansa pastel khas dunia bayi: hero 
 
 | Halaman | Fitur |
 |:---:|---|
-| **Beranda** (`index.html`) | Hero sambutan, keunggulan toko (pengiriman aman, produk pilihan, belanja mudah), daftar produk, promo pilihan dengan hitung mundur, dan pengurutan produk (rekomendasi, harga termurah, harga termahal, rating tertinggi, paling laris) |
-| **Keranjang** (`keranjang.html`) | Daftar produk yang dipilih, jumlah item, dan total belanja |
-| **Pesan** (`pesan.html`) | Formulir pemesanan untuk menyelesaikan pembelian |
+| **Beranda** (`index.html`) | Hero sambutan, tombol "Belanja Sekarang", dan keunggulan toko (pengiriman aman, produk pilihan, belanja mudah) |
+| **Produk** (`produk.html`) | 24 produk dalam 6 kategori, pencarian produk, filter kategori, produk favorit, pengurutan (rekomendasi, termurah, termahal, rating tertinggi, paling laris), promo pilihan dengan hitung mundur, dan detail produk lewat dialog |
+| **Keranjang** (`keranjang.html`) | Tambah, kurangi, dan hapus produk, kode voucher (`BAYI10` dan `PINK20`), serta ringkasan subtotal dan total belanja |
+| **Pesan** (`pesan.html`) | Formulir pemesanan dengan validasi, pilihan kurir dan metode pembayaran, gratis ongkir untuk belanja minimal Rp200.000, dan riwayat pesanan |
 
 ## Teknologi
 
-- HTML5
-- CSS3
-- JavaScript
+- HTML5 dengan Semantic HTML
+- CSS3 responsif (Grid, Flexbox, CSS variables)
+- JavaScript (function, selection, looping, object)
+- DOM dan EventListener
+- jQuery 3.7.1 untuk pencarian dan filter produk, efek animasi (fade, slide), serta pengelolaan keranjang dan form
+- LocalStorage untuk menyimpan keranjang, favorit, voucher, dan riwayat pesanan di browser
 - GitHub Pages (hosting)
 
 ## Struktur Folder
@@ -26,14 +30,13 @@ Tampilannya dibuat lembut dan hangat dengan nuansa pastel khas dunia bayi: hero 
 ```
 project_UAS_Toko-perlengkapan-bayi/
 ├── index.html
+├── produk.html
 ├── keranjang.html
 ├── pesan.html
-├── css/
-├── js/
-└── img/
+├── style.css
+├── app.js
+└── images/
 ```
-
-> Sesuaikan struktur folder di atas dengan isi repository kamu.
 
 ## Cara Menjalankan
 
